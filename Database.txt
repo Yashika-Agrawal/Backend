@@ -1,0 +1,16 @@
+Database design
+
+uniqueId ( from mongoose _id)
+name
+email
+password
+role
+isVerified
+
+verificationToken
+refreshToken
+resetPasswordToken
+resetPasswordExpires
+
+CreatedAt //from timestamp true db
+UpdatedAt

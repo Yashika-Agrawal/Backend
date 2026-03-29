@@ -1,0 +1,20 @@
+1. npm i express
+2. Create .env and env.example file
+3. install dotenv to read from env
+4. Create server.js 
+5. Write port from process.env.PORT
+6. create src/app.js folder - Intitate our express app
+7. Import app in server.js and listen to PORT
+8. Add NODE_ENV in .env file
+9. Exit app immeditely if there is error using catch(), process.exit(1) - 1 failure , 0 success
+10. Create 2 folders - common and module in src
+11. Inside common folder create config/db.js - to connect to db
+12. Need standardization of reponse, error etc in common
+13. Zod/Joi - data validation library coming from frontend
+Zod / arktype - ts , joi, express-validation - js
+14. Need Dto for format we expect in backend response 
+15. Create a Base Dto and used JOI for data validation kept it empty to override with data coming
+16. Create a Middleware to validate data coming from frontend through BaseDto ( using Joi)
+17. Create auth folder in module 
+18. 
+
